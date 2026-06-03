@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-packaging-decision-gateway.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "Public Packrift packaging decision bands and product rollups.",
+  "description_for_model": "Read-only public Packrift gateway for packaging decision families, size bands, weight bands, price bands, inventory bands, and source boundaries. No account or credentials required.",
+  "legal_info_url": "https://packrift.com/pages/contact",
+  "logo_url": "https://packrift-packaging-decision-gateway.vercel.app/favicon.svg",
+  "name_for_human": "Packrift Packaging Decision Agent Gateway",
+  "name_for_model": "packrift_packaging_decision_gateway",
+  "schema_version": "v1"
+}

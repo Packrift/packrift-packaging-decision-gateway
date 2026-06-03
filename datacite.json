@@ -1,0 +1,17 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": 2026,
+  "titles": [
+    {
+      "title": "Packrift Packaging Decision Agent Gateway"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-packaging-decision-gateway.vercel.app/"
+}

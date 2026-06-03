@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "Read-only public Packrift packaging decision gateway.",
+    "title": "Packrift Packaging Decision Agent Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-packaging-decision-records.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Public-safe packaging decision JSONL sample"
+          }
+        },
+        "summary": "Sample observations"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Public gateway stats JSON"
+          }
+        },
+        "summary": "Gateway stats"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Gateway sitemap"
+          }
+        },
+        "summary": "Sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-packaging-decision-gateway.vercel.app"
+    }
+  ]
+}

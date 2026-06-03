@@ -1,0 +1,71 @@
+{
+  "agent_notes": "Read-only public gateway. No account, login, API key, private credential, payment, or 2FA is required. Pricing for this reference corpus is free. Public packaging decision bands only; check live Packrift product pages and checkout before purchase. This is not a live checkout, shipping quote, delivery promise, inventory guarantee, certification, vendor financial disclosure, margin report, customer/order/cart/payment system, private source path, private freight source, or live availability guarantee.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift reference gateway for public packaging decision families, catalog fit bands, SKU rollups, and source boundaries.",
+  "documentation": "https://packrift-packaging-decision-gateway.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch packaging decision gateway counts and source boundaries.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for packaging decision families, product-type rollups, band rollups, and source asset URLs."
+    },
+    {
+      "description": "Fetch sample public Packrift packaging decision rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-packaging-decision-records.jsonl",
+      "response_description": "Public-safe sample rows with SKU, product URL, decision family, product type, size band, weight band, price band, inventory band, and catalog source status."
+    },
+    {
+      "description": "Enumerate Packaging Decision Gateway crawlable URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing gateway home, manifest, OpenAPI, data, methodology, and compact rollup URLs."
+    }
+  ],
+  "homepage": "https://packrift-packaging-decision-gateway.vercel.app/",
+  "last_updated": "2026-06-03T05:30:45Z",
+  "name": "Packrift Packaging Decision Agent Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "tags": [
+    "packaging",
+    "ecommerce",
+    "packaging-decision",
+    "catalog",
+    "agent-commerce"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "description": "Compact Packrift packaging decision gateway.",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-packaging-decision-gateway.vercel.app/data/stats.json"
+    }
+  ],
+  "landingPage": "https://packrift-packaging-decision-gateway.vercel.app/",
+  "title": "Packrift Packaging Decision Agent Gateway"
+}

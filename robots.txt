@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-packaging-decision-gateway.vercel.app/sitemap.xml

@@ -1,0 +1,9 @@
+.DS_Store
+.vercel/
+*.log
+STATUS-*.md
+swh-save-*.json
+swh-snapshot-*.json
+swh-origin-*.json
+swh-revision-*.json
+swh-directory-*.json

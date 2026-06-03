@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Packaging Decision Agent Gateway</title>
+  <meta name="description" content="Compact Packrift agent gateway for public packaging decision bands and product rollups.">
+  <link rel="canonical" href="https://packrift-packaging-decision-gateway.vercel.app/">
+  <style>
+    :root { color-scheme: light; --ink:#17242b; --muted:#53626d; --line:#d9e0e6; --panel:#fff; --bg:#f8f8f5; --accent:#17695e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:15px/1.5 Arial, Helvetica, sans-serif; color:var(--ink); background:var(--bg); }
+    header, main, footer { max-width:1120px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; letter-spacing:0; }
+    p { color:var(--muted); max-width:900px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:82px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    code { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:13px; }
+    @media (max-width:760px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Packaging Decision Agent Gateway","description":"Compact Packrift gateway for public packaging decision families, size bands, weight bands, and product rollups.","url":"https://packrift-packaging-decision-gateway.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift-packaging-decision-atlas.vercel.app/","dateModified":"2026-06-03T05:30:45Z","variableMeasured":["decision family","size band","weight band","price band","inventory band","product type","public product URL"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-packaging-decision-gateway.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://packrift-packaging-decision-gateway.vercel.app/data/sample-packaging-decision-records.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift-packaging-decision-atlas.vercel.app/"}],"measurementTechnique":"Static public-safe rollup over verified Packrift packaging decision records.","size":"4,854 public catalog SKUs represented upstream"}</script>
+</head>
+<body>
+  
+  <header>
+    <h1>Packrift Packaging Decision Agent Gateway</h1>
+    <p>Compact host-level gateway for the verified Packrift Packaging Decision Atlas. It gives agents a small public map of packaging decision families, size/weight/price/inventory bands, product types, and canonical Packrift product links without copying the full 4,935-URL atlas.</p>
+    <div class="links">
+      <a href="https://packrift-packaging-decision-atlas.vercel.app/">Full atlas</a>
+      <a href="/methodology">Methodology</a>
+      <a href="/decision-families">Decision families</a>
+      <a href="/product-types">Product types</a>
+      <a href="/size-bands">Size bands</a>
+      <a href="/weight-bands">Weight bands</a>
+      <a href="/price-bands">Price bands</a>
+      <a href="/inventory-bands">Inventory bands</a>
+      <a href="/skus">SKU rollup</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-packaging-decision-records.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>4,854</strong>SKUs represented upstream</div>
+      <div class="stat"><strong>8</strong>decision families</div>
+      <div class="stat"><strong>24</strong>product types</div>
+      <div class="stat"><strong>4,935</strong>full-atlas URLs</div>
+    </div>
+    <section class="panel">
+      <h2>Sample Decision Rows</h2>
+      <table><thead><tr><th>SKU</th><th>Decision Family</th><th>Product Type</th><th>Size Band</th><th>Weight Band</th><th>Price Band</th></tr></thead><tbody><tr><td><a href="https://packrift.com/products/3x5-2-mil-clear-poly-bags-on-roll-auto-fill-compatible-3000-roll">AB205</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>1-to-4-lb</td><td>25-to-49</td></tr>
+<tr><td><a href="https://packrift.com/products/4x8-2-mil-pre-opened-poly-bags-on-roll-1750-count">AB211</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>25-to-49</td></tr>
+<tr><td><a href="https://packrift.com/products/5x8-2-mil-pre-opened-poly-bags-on-roll-1750-ct-auto-fill">AB213</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>50-to-99</td></tr>
+<tr><td><a href="https://packrift.com/products/8x12-2-mil-pre-opened-poly-bags-on-roll-auto-fill-ready-1250-roll">AB219</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>50-to-99</td></tr>
+<tr><td><a href="https://packrift.com/products/10x12-2-mil-pre-opened-poly-bags-on-roll-1250-roll">AB221</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>100-to-249</td></tr>
+<tr><td><a href="https://packrift.com/products/5x7-4-mil-pre-opened-poly-bags-on-roll-1000ct-auto-fill">AB312</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>25-to-49</td></tr>
+<tr><td><a href="https://packrift.com/products/5x8-4-mil-clear-poly-bags-on-roll-auto-fill-compatible-1000-roll">AB313</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>100-to-249</td></tr>
+<tr><td><a href="https://packrift.com/products/10-x-5-4-mil-clear-poly-bags-on-roll-1000-pack">AB314</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>100-to-249</td></tr>
+<tr><td><a href="https://packrift.com/products/6x8-4-mil-pre-opened-poly-bags-on-roll-750-count">AB315</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>25-to-49</td></tr>
+<tr><td><a href="https://packrift.com/products/12-x-8-4-mil-pre-opened-poly-bags-on-roll-auto-fill-equipment-compatible-750-roll">AB319</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>50-to-99</td></tr>
+<tr><td><a href="https://packrift.com/products/10x15-4-mil-pre-opened-poly-bags-on-roll-500-pack">AB322</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>100-to-249</td></tr>
+<tr><td><a href="https://packrift.com/products/4x6-1-mil-pre-opened-poly-bags-on-roll-2500-count">AB324</a></td><td>Bags and poly packaging</td><td>Bags - Poly</td><td>dimension-not-listed</td><td>5-to-19-lb</td><td>50-to-99</td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>SKU Rollup</h2><table><thead><tr><th>SKU</th><th>Product</th><th>Decision Family</th><th>Size Band</th><th>Weight Band</th></tr></thead><tbody><tr><td><a href="/sku/ab205">AB205</a></td><td><a href="https://packrift.com/products/3x5-2-mil-clear-poly-bags-on-roll-auto-fill-compatible-3000-roll">3x5&quot; 2 Mil Clear Poly Bags on Roll - Auto Fill Compatible, 3000/Roll</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>1-to-4-lb</td></tr>
+<tr><td><a href="/sku/ab211">AB211</a></td><td><a href="https://packrift.com/products/4x8-2-mil-pre-opened-poly-bags-on-roll-1750-count">4x8&quot; 2 Mil Pre-Opened Poly Bags on Roll - 1750 Count</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab213">AB213</a></td><td><a href="https://packrift.com/products/5x8-2-mil-pre-opened-poly-bags-on-roll-1750-ct-auto-fill">5x8&quot; 2 Mil Pre-Opened Poly Bags on Roll - 1750 ct Auto-Fill</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab219">AB219</a></td><td><a href="https://packrift.com/products/8x12-2-mil-pre-opened-poly-bags-on-roll-auto-fill-ready-1250-roll">8x12&quot; 2 Mil Pre-Opened Poly Bags on Roll - Auto-Fill Ready, 1250/Roll</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab221">AB221</a></td><td><a href="https://packrift.com/products/10x12-2-mil-pre-opened-poly-bags-on-roll-1250-roll">10x12&quot; 2 Mil Pre-Opened Poly Bags on Roll - 1250/Roll</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab312">AB312</a></td><td><a href="https://packrift.com/products/5x7-4-mil-pre-opened-poly-bags-on-roll-1000ct-auto-fill">5x7&quot; 4 Mil Pre-Opened Poly Bags on Roll - 1000ct Auto-Fill</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab313">AB313</a></td><td><a href="https://packrift.com/products/5x8-4-mil-clear-poly-bags-on-roll-auto-fill-compatible-1000-roll">5x8&quot; 4 Mil Clear Poly Bags on Roll - Auto-Fill Compatible, 1000/Roll</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab314">AB314</a></td><td><a href="https://packrift.com/products/10-x-5-4-mil-clear-poly-bags-on-roll-1000-pack">10&quot; x 5&quot; 4 Mil Clear Poly Bags on Roll - 1000 Pack</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab315">AB315</a></td><td><a href="https://packrift.com/products/6x8-4-mil-pre-opened-poly-bags-on-roll-750-count">6x8&quot; 4 Mil Pre-Opened Poly Bags on Roll - 750 Count</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr>
+<tr><td><a href="/sku/ab319">AB319</a></td><td><a href="https://packrift.com/products/12-x-8-4-mil-pre-opened-poly-bags-on-roll-auto-fill-equipment-compatible-750-roll">12 x 8&quot; 4 Mil Pre-Opened Poly Bags on Roll - Auto-Fill Equipment Compatible, 750/Roll</a></td><td>Bags and poly packaging</td><td>dimension-not-listed</td><td>5-to-19-lb</td></tr></tbody></table></div>
+      <div class="panel"><h2>Decision Families</h2><table><tr><th>Corrugated Shipping Boxes</th><td>1,495</td></tr>
+<tr><th>Self Seal Mailers And Envelope Mailers</th><td>1,083</td></tr>
+<tr><th>Bags And Poly Packaging</th><td>954</td></tr>
+<tr><th>Shipping And Product Labels</th><td>813</td></tr>
+<tr><th>Sealing Tape And Adhesives</th><td>235</td></tr>
+<tr><th>Pallet Wrap And Film</th><td>136</td></tr>
+<tr><th>Warehouse And Packaging Supplies</th><td>113</td></tr>
+<tr><th>Protective Cushioning</th><td>25</td></tr></table></div>
+      <div class="panel"><h2>Size Bands</h2><table><tr><th>Dimension Not Listed</th><td>2,344</td></tr>
+<tr><th>Small</th><td>859</td></tr>
+<tr><th>Medium</th><td>613</td></tr>
+<tr><th>Large</th><td>477</td></tr>
+<tr><th>Oversized</th><td>361</td></tr>
+<tr><th>Extra Small</th><td>200</td></tr></table></div>
+      <div class="panel"><h2>Weight Bands</h2><table><tr><th>5 To 19 Lb</th><td>2,103</td></tr>
+<tr><th>20 To 49 Lb</th><td>1,624</td></tr>
+<tr><th>1 To 4 Lb</th><td>785</td></tr>
+<tr><th>Under 1 Lb</th><td>220</td></tr>
+<tr><th>50 Plus Lb</th><td>122</td></tr></table></div>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This gateway is static public packaging decision evidence. Exact source prices, exact inventory counts, exact dimensions, and exact weights are not included in gateway sample rows. Packrift.com product pages and checkout remain the buying source of truth.</p>
+    </section>
+  </main>
+
+  <footer><p>Generated 2026-06-03T05:30:45Z from the verified Packrift public packaging decision atlas snapshot.</p></footer>
+</body>
+</html>

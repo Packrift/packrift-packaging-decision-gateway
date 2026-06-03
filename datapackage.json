@@ -1,0 +1,23 @@
+{
+  "description": "Compact public Packrift packaging decision gateway.",
+  "homepage": "https://packrift-packaging-decision-gateway.vercel.app/",
+  "name": "packrift-packaging-decision-gateway",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-packaging-decision-records",
+      "path": "data/sample-packaging-decision-records.jsonl"
+    },
+    {
+      "format": "json",
+      "name": "top-skus",
+      "path": "data/top-skus.json"
+    }
+  ],
+  "title": "Packrift Packaging Decision Agent Gateway"
+}

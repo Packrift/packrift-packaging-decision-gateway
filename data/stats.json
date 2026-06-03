@@ -1,0 +1,85 @@
+{
+  "full_atlas": "https://packrift-packaging-decision-atlas.vercel.app/",
+  "gateway_sitemap_url_count": 58,
+  "generated_at": "2026-06-03T05:30:45Z",
+  "host": "packrift-packaging-decision-gateway.vercel.app",
+  "rollups": {
+    "decision_families": {
+      "Bags and poly packaging": 954,
+      "Corrugated shipping boxes": 1495,
+      "Pallet wrap and film": 136,
+      "Protective cushioning": 25,
+      "Sealing tape and adhesives": 235,
+      "Self-seal mailers and envelope mailers": 1083,
+      "Shipping and product labels": 813,
+      "Warehouse and packaging supplies": 113
+    },
+    "dimension_statuses": {
+      "catalog_spec_readback": 2200,
+      "metafield": 2608,
+      "not_required": 32,
+      "title_catalog_spec_readback": 14
+    },
+    "inventory_bands": {
+      "100-to-499": 3599,
+      "25-to-99": 2,
+      "500-plus": 1253
+    },
+    "price_bands": {
+      "10-to-24": 729,
+      "100-to-249": 880,
+      "25-to-49": 1369,
+      "250-plus": 105,
+      "50-to-99": 1662,
+      "under-10": 109
+    },
+    "product_types": {
+      "Adhesives & Glue": 9,
+      "Bags - Poly": 838,
+      "Bins, Shelving & Storage": 186,
+      "Boxes - Corrugated": 1154,
+      "Boxes - Mailers": 634,
+      "Bubble, Foam & Cushioning": 100,
+      "Cable Ties": 2,
+      "Chipboard Cartons": 105,
+      "Cold Packs": 23,
+      "Edge Protectors": 62,
+      "Envelopes & Mailers": 252,
+      "Facilities Maintenance": 1,
+      "Labels": 341,
+      "Mailing Tubes": 131,
+      "Material Handling": 5,
+      "Packing List Envelopes": 98,
+      "Papers, Newsprint & Tissue": 153,
+      "Shrink Film": 12,
+      "Strapping": 23,
+      "Stretch Film": 37,
+      "Tags": 284,
+      "Tape": 400,
+      "Tape Dispensers": 1,
+      "Warehouse Supplies": 3
+    },
+    "size_bands": {
+      "dimension-not-listed": 2344,
+      "extra-small": 200,
+      "large": 477,
+      "medium": 613,
+      "oversized": 361,
+      "small": 859
+    },
+    "weight_bands": {
+      "1-to-4-lb": 785,
+      "20-to-49-lb": 1624,
+      "5-to-19-lb": 2103,
+      "50-plus-lb": 122,
+      "under-1-lb": 220
+    }
+  },
+  "site": "https://packrift-packaging-decision-gateway.vercel.app",
+  "source": "Packrift public packaging decision atlas snapshot",
+  "title": "Packrift Packaging Decision Agent Gateway",
+  "upstream_decision_family_count": 8,
+  "upstream_product_type_count": 24,
+  "upstream_sitemap_url_count": 4935,
+  "upstream_sku_count": 4854
+}

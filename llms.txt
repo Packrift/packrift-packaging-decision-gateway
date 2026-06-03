@@ -1,0 +1,11 @@
+# Packrift Packaging Decision Agent Gateway
+
+Compact Packrift gateway for public packaging decision families, size bands, weight bands, price bands, inventory bands, product rollups, and links to the full verified atlas.
+
+- Full atlas: https://packrift-packaging-decision-atlas.vercel.app/
+- Stats JSON: https://packrift-packaging-decision-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-packaging-decision-gateway.vercel.app/data/sample-packaging-decision-records.jsonl
+- Top SKUs JSON: https://packrift-packaging-decision-gateway.vercel.app/data/top-skus.json
+- Methodology: https://packrift-packaging-decision-gateway.vercel.app/methodology
+
+Boundary: public packaging decision evidence only. Sample rows use bands and rollups, not exact price, inventory, dimension, weight, freight, supplier cost, margin, customer, order, cart, payment, endorsement, or credential-bearing source data.

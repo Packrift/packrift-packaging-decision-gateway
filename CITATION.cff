@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Packrift Packaging Decision Agent Gateway"
+authors:
+  - name: "Packrift LLC"
+url: "https://packrift-packaging-decision-gateway.vercel.app/"
+date-released: "2026-06-03"
